@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# We WANT the database in git so Streamlit Cloud can read it
+!data/processed/uac_database.db
+
+# We can ignore raw CSVs to save space
+data/raw/*.csv
+
